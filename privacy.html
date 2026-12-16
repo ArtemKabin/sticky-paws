@@ -15,39 +15,44 @@
     <a href="./">Home</a>
     <a href="terms.html">Terms</a>
     <a href="privacy.html" aria-current="page">Privacy</a>
+    <a href="data-deletion.html">Data deletion</a>
   </nav>
 </header>
 <main>
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: 12 December 2026</p>
+<p class="updated">Last updated: 16 December 2026</p>
 
-<p>Sticky Paws is a self-hosted posting assistant. This policy explains what data it uses, why, and how you can remove it.</p>
+<p>Sticky Paws (the Meta app "Sticky-Paws" and the TikTok app "Sticky Paws") is a self-hosted posting assistant. It is run by a private individual for personal use only and publishes only to the owner's own TikTok, Facebook Page and Instagram accounts. This policy explains what data it uses, why, and how to remove it.</p>
 
 <h2>Data we use</h2>
 <div class="card">
   <ul>
-    <li><strong>TikTok account info</strong> (scope <code>user.info.basic</code>): your display name and avatar, to show which account a video will be posted to.</li>
-    <li><strong>Access and refresh tokens</strong> from TikTok Login Kit, so Sticky Paws can post the videos you approve (scope <code>video.publish</code>).</li>
-    <li><strong>Your videos, captions and post settings</strong> (privacy level, comments/Duet/Stitch, commercial content disclosure) that you choose for each post.</li>
-    <li><strong>Post results</strong>: the publish status and post link returned by TikTok.</li>
+    <li><strong>TikTok account info</strong> (scope <code>user.info.basic</code>): display name and avatar, to show which account a video will be posted to.</li>
+    <li><strong>Facebook Page</strong>: the Page ID and name of the owner's own Page.</li>
+    <li><strong>Instagram</strong>: the Instagram Business/Creator account ID and username of the owner's own account.</li>
+    <li><strong>Access and refresh tokens</strong> from TikTok Login Kit and Facebook Login (OAuth), so Sticky Paws can post what the owner approves (for TikTok, scope <code>video.publish</code>).</li>
+    <li><strong>Photos, videos, captions and post settings</strong> the owner uploads and chooses for each post (on TikTok: privacy level, comments/Duet/Stitch, commercial content disclosure).</li>
+    <li><strong>Post results</strong>: publish status and post link, and basic post insights (such as views or likes) only if that feature is used.</li>
   </ul>
 </div>
 
 <h2>What we do not collect</h2>
-<p>Sticky Paws does not read your feed, followers, messages, analytics or other people's content. It uses no advertising, tracking or analytics tools, and no cookies on this website.</p>
+<p>Sticky Paws does not read feeds, followers, messages or other people's content, and collects no data from other users. It uses no advertising, tracking or analytics tools, and no cookies on this website.</p>
 
 <h2>How the data is used</h2>
-<p>Only to publish the posts you approve and to show you their result. Data is never sold, rented or shared with third parties, except the video and settings sent to TikTok itself when you post.</p>
+<p>Only to publish the owner's own posts and to show their status. No ads. Data is never sold, rented or shared with third parties, except the content and settings sent to TikTok, Facebook or Instagram itself when posting.</p>
 
 <h2>Where it is stored</h2>
-<p>Everything is stored on the developer's own private server. Tokens are kept in access-restricted files and are never shown in chats or logs. Videos are kept in your private storage until you delete them.</p>
+<p>Everything is stored on the owner's own home server (a self-hosted Postiz instance and its database). Tokens are kept in access-restricted storage and are never shown in chats or logs. Media is kept in private storage until it is deleted.</p>
 
 <h2>How long</h2>
-<p>Tokens are kept until you disconnect the app or ask for deletion. Videos and post records are kept until you delete them or ask us to.</p>
+<p>Tokens are kept only as long as the account stays connected. Media and post records are kept until they are deleted or deletion is requested.</p>
 
 <h2>Your choices</h2>
+<p>To disconnect the app or delete data, follow the <a href="data-deletion.html">Data Deletion Instructions</a>. In short:</p>
 <ul>
-  <li><strong>Disconnect:</strong> TikTok app → Settings and privacy → Security → Manage app permissions → Sticky Paws → Remove. The tokens stop working immediately.</li>
+  <li><strong>TikTok:</strong> TikTok app → Settings and privacy → Security → Manage app permissions → Sticky Paws → Remove. The tokens stop working immediately.</li>
+  <li><strong>Facebook / Instagram:</strong> Facebook → Settings &amp; privacy → Settings → Business integrations (or Apps and websites) → Sticky-Paws → Remove. This revokes the tokens.</li>
   <li><strong>Delete your data:</strong> email <a href="mailto:edge.spirit2288@gmail.com">edge.spirit2288@gmail.com</a>; it is deleted within 30 days.</li>
 </ul>
 
@@ -62,8 +67,8 @@
 </main>
 <footer>
   Sticky Paws · Contact: <a href="mailto:edge.spirit2288@gmail.com">edge.spirit2288@gmail.com</a> ·
-  <a href="terms.html">Terms of Service</a> · <a href="privacy.html">Privacy Policy</a><br>
-  Sticky Paws is not affiliated with or endorsed by TikTok, YouTube, Instagram or X.
+  <a href="terms.html">Terms of Service</a> · <a href="privacy.html">Privacy Policy</a> · <a href="data-deletion.html">Data Deletion</a><br>
+  Sticky Paws is not affiliated with or endorsed by TikTok, YouTube, Meta (Facebook, Instagram) or X.
 </footer>
 </body>
 </html>
